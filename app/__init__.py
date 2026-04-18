@@ -1,0 +1,1 @@
+"""TRFC FastAPI application package."""
